@@ -60,13 +60,11 @@ article:hover .play { text-decoration: underline; text-decoration-thickness: 2px
 .stars img:nth-of-type(3) { margin-top: 76px; }
 .stars:hover img { transform: translateY(-12px); }
 
-.early { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.early article { overflow: hidden; padding-bottom: 28px; background: var(--yellow); }
-.early article:nth-child(2) { background: #efefef; }
-.early article:nth-child(3) { background: #d9e6df; }
+.early { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.early article { overflow: hidden; padding-bottom: 28px; background: #efefef; }
+.early article:nth-child(2) { background: #d9e6df; }
 .early img { width: 100%; height: clamp(190px, 21vw, 300px); object-fit: cover; }
-.early article:nth-child(1) img { object-position: 50% 0; }
-.early article:nth-child(2) img { object-fit: contain; }
+.early article:nth-child(1) img { object-fit: contain; }
 .early h3 { position: relative; margin: 20px var(--side) 4px; font-size: 22px; font-stretch: 112%; line-height: 1.15; }
 .early p { margin: 0 var(--side) 6px; }
 .early .meta a, #data .meta a { margin-block: -10px; }
